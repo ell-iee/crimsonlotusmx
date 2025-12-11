@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regras • Crimson Lotus</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* ===========================
+           ESTILO CELESTIAL CRIMSON LOTUS
+        ============================ */
+
+        /* Banner */
+        .lotus-banner {
+            background: linear-gradient(135deg, rgba(255,180,180,0.18), rgba(255,230,200,0.10));
+            border: 2px solid rgba(255,210,180,0.35);
+            padding: 25px;
+            border-radius: 18px;
+            text-align: center;
+            margin-bottom: 35px;
+            box-shadow: 0 0 18px rgba(255,200,160,0.25);
+        }
+
+        .lotus-banner i {
+            color: #ff9fb7;
+            font-size: 26px;
+        }
+
+        .separator {
+            text-align: center;
+            margin: 35px 0;
+            font-size: 22px;
+            letter-spacing: 6px;
+            color: #e0c99f;
+        }
+
+        /* Caixas douradas celestiais */
+        .celestial-box {
+            border: 2px solid #d6b67a;
+            border-radius: 18px;
+            padding: 22px;
+            margin: 25px 0;
+            background: rgba(255,249,235,0.07);
+            backdrop-filter: blur(4px);
+            box-shadow: 0 0 12px rgba(214,182,122,0.35);
+            position: relative;
+            animation: fadeGlow 3s ease-in-out infinite alternate;
+        }
+
+        @keyframes fadeGlow {
+            from { box-shadow: 0 0 12px rgba(214,182,122,0.25); }
+            to   { box-shadow: 0 0 22px rgba(214,182,122,0.45); }
+        }
+
+        .celestial-box::before,
+        .celestial-box::after {
+            content: "✦";
+            font-size: 22px;
+            color: #e8c27a;
+            position: absolute;
+            top: -14px;
+        }
+
+        .celestial-box::before { left: 18px; }
+        .celestial-box::after  { right: 18px; }
+
+        /* Avisos */
+        .warning-box {
+            border: 2px solid #ffb0b0;
+            background: rgba(255,224,224,0.09);
+            padding: 22px;
+            border-radius: 18px;
+            margin-top: 20px;
+            box-shadow: 0 0 12px rgba(255,170,170,0.20);
+        }
+
+        .warning-box h3 {
+            color: #ff8a8a;
+            margin-bottom: 10px;
+        }
+
+        .rules-list li {
+            margin: 10px 0;
+            padding-left: 8px;
+            list-style: none;
+        }
+
+        .rules-list i {
+            margin-right: 8px;
+            color: #d6b67a;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <i class="fa-solid fa-seedling"></i> Crimson Lotus
+    </div>
+
+    <nav>
+        <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+        <a href="house.html"><i class="fa-solid fa-book"></i> House</a>
+        <a href="fundadoras.html"><i class="fa-solid fa-crown"></i> Fundadoras</a>
+        <a href="equipe.html"><i class="fa-solid fa-users"></i> Equipe</a>
+        <a href="regras.html" class="active"><i class="fa-solid fa-scale-balanced"></i> Regras</a>
+        <a href="personagens.html"><i class="fa-solid fa-masks-theater"></i> Personagens</a>
+    </nav>
+</header>
+
+<main class="page-container">
+
+    <!-- BANNER -->
+    <section class="lotus-banner">
+        <h1><i class="fa-solid fa-book-open"></i> Regras da Crimson Lotus</h1>
+        <p>Um espaço seguro, acolhedor e inspirado no universo MXTX.</p>
+    </section>
+
+    <div class="separator">✦ ✦ ✦</div>
+
+    <!-- AVISOS IMPORTANTES -->
+    <section class="warning-box">
+        <h3><i class="fa-solid fa-circle-exclamation"></i> Avisos Importantes</h3>
+        <p>
+            A Crimson Lotus é construída para ser um ambiente confortável, inclusivo e respeitoso.
+            As regras existem para garantir o bem-estar de todos e manter a convivência sempre harmoniosa.
+        </p>
+    </section>
+
+    <div class="separator">✦ ✦ ✦</div>
+
+    <!-- REGRAS GERAIS -->
+    <section class="celestial-box">
+        <h2><i class="fa-solid fa-list-check"></i> Regras Gerais</h2>
+
+        <ul class="rules-list">
+            <li><i class="fa-solid fa-ban"></i> Proibido qualquer tipo de mídia +18. A infração resulta em banimento.</li>
+            <li><i class="fa-solid fa-heart"></i> Seja respeitoso. Racismo, gordofobia, homofobia ou qualquer preconceito não será tolerado.</li>
+            <li><i class="fa-solid fa-link-slash"></i> Proibido divulgar links de grupos sem permissão prévia de um ADM.</li>
+            <li><i class="fa-solid fa-user-shield"></i> É proibido expor informações pessoais de outros membros.</li>
+            <li><i class="fa-solid fa-comments"></i> Seja ativo no chat. Caso precise se ausentar, avise um ADM.</li>
+            <li><i class="fa-solid fa-people-line"></i> Panelinhas e excluir outros membros não são permitidos.</li>
+            <li><i class="fa-solid fa-bell-slash"></i> Proibido spam ou flood.</li>
+        </ul>
+    </section>
+
+    <div class="separator">✦ ✦ ✦</div>
+
+    <!-- CONTEÚDOS SENSÍVEIS -->
+    <section class="celestial-box">
+        <h2><i class="fa-solid fa-triangle-exclamation"></i> Conteúdos Sensíveis</h2>
+        <p>
+            Caso compartilhe conteúdos delicados (gatilhos, traumas, violência etc.),
+            utilize <strong>aviso de gatilho</strong> e marque como conteúdo sensível.
+            Nosso objetivo é preservar a segurança emocional de todos.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>
+        <i class="fa-solid fa-seedling"></i>
+        Crimson Lotus • Regras e Diretrizes
+    </p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ficha Pessoal • Crimson Lotus</title>
+
+    <!-- CSS GLOBAL -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Ícones -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <i class="fa-solid fa-seedling"></i> Crimson Lotus
+    </div>
+
+    <nav>
+        <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+        <a href="house.html"><i class="fa-solid fa-book"></i> House</a>
+        <a href="fundadoras.html"><i class="fa-solid fa-crown"></i> Fundadoras</a>
+        <a href="equipe.html"><i class="fa-solid fa-users"></i> Equipe</a>
+        <a href="personagens.html"><i class="fa-solid fa-masks-theater"></i> Personagens</a>
+        <a href="ficha.html" class="active"><i class="fa-solid fa-pen-nib"></i> Ficha</a>
+    </nav>
+
+    <div class="social-icons">
+        <a class="tiktok"
+           href="https://www.tiktok.com/@crisomlotus.house?_r=1&_t=ZS-921OhldbKNB"
+           target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+
+        <a class="whatsapp"
+           href="https://chat.whatsapp.com/IImWyCfE3lfLqzPrKfKk8q"
+           target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+</header>
+
+<main class="form-page">
+
+    <form id="fichaForm" class="form-card">
+        <h1><i class="fa-solid fa-user-astronaut"></i> Ficha Pessoal</h1>
+        <p>
+            Última etapa! Esta ficha é sobre você — assim a house sabe como te tratar direitinho.
+        </p>
+
+        <p>
+            Personagem em cadastro:
+            <span id="fichaCharacterLabel">Carregando...</span>
+        </p>
+
+        <h2 class="form-section-title">Informações básicas</h2>
+
+        <div class="form-flex">
+            <div class="form-group">
+                <label for="fichaName">Nome / usuário *</label>
+                <input type="text" id="fichaName" name="fichaName"
+                       placeholder="Ex.: Ellie, @hua.lotus">
+            </div>
+
+            <div class="form-group">
+                <label for="fichaAge">Idade</label>
+                <input type="text" id="fichaAge" name="fichaAge"
+                       placeholder="Ex.: 24">
+            </div>
+        </div>
+
+        <div class="form-flex">
+            <div class="form-group">
+                <label for="fichaPronouns">Pronomes</label>
+                <input type="text" id="fichaPronouns" name="fichaPronouns"
+                       placeholder="Ex.: ela/dela, ele/dele…">
+            </div>
+
+            <div class="form-group">
+                <label for="fichaSexuality">Sexualidade</label>
+                <input type="text" id="fichaSexuality" name="fichaSexuality"
+                       placeholder="Opcional">
+            </div>
+
+            <div class="form-group">
+                <label for="fichaCivil">Estado civil</label>
+                <input type="text" id="fichaCivil" name="fichaCivil"
+                       placeholder="Ex.: solteira, noiva, casada…">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="fichaExtraAbout">Informações adicionais sobre você</label>
+            <textarea id="fichaExtraAbout" name="fichaExtraAbout"
+                      placeholder="Jeito que gosta de ser tratada, observações importantes, curiosidades…"></textarea>
+        </div>
+
+        <div class="form-actions">
+            <button type="submit" class="btn-primary">Finalizar e ver personagem</button>
+        </div>
+    </form>
+
+</main>
+
+<footer>
+    <p>© Crimson Lotus • Ficha Pessoal</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

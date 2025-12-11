@@ -1,0 +1,605 @@
+/* ---------------------------------------------------------
+   🔥 CRIMSON LOTUS — CSS COMPLETO
+   Design inspirado em MXTX (MDZS • TGCF • SVSSS)
+   TOTALMENTE RESTAURADO PARA ELLIE ❤️
+----------------------------------------------------------*/
+
+/* -------------------- VARIÁVEIS DE COR -------------------- */
+:root {
+    --bg-dark: #0d0d0d;
+    --card-dark: #111;
+    --border-soft: rgba(255, 255, 255, 0.08);
+
+    --jade: #00ff88;
+    --jade-glow: 0 0 10px #00ff88, 0 0 20px #00ff88;
+
+    --red: #ff2e2e;
+    --red-glow: 0 0 10px #ff2e2e, 0 0 20px #ff2e2e;
+
+    --text-light: #eaeaea;
+    --text-muted: #b5b5b5;
+
+    --radius: 12px;
+    --transition: 0.25s ease-in-out;
+}
+
+/* -------------------- BASE DO SITE -------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: var(--bg-dark);
+    color: var(--text-light);
+    animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+a {
+    text-decoration: none;
+    color: var(--text-light);
+}
+
+/* -------------------- BANNER PRINCIPAL -------------------- */
+.banner {
+    width: 100%;
+    padding: 60px 0;
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 700;
+    background: linear-gradient(90deg,#8c0000,#b30000,#d30000,#00994c,#00cc66);
+}
+
+/* -------------------- CABEÇALHO / NAVBAR -------------------- */
+header {
+    background: #0f0f0f;
+    border-bottom: 1px solid var(--border-soft);
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    font-weight: 700;
+    font-size: 1.3rem;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--jade);
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    font-size: 0.95rem;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+nav a:hover {
+    color: var(--jade);
+    text-shadow: var(--jade-glow);
+}
+
+/* Ícones sociais */
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    font-size: 1.4rem;
+    transition: 0.3s;
+}
+
+.social-icons .tiktok:hover {
+    color: var(--red);
+    text-shadow: var(--red-glow);
+}
+
+.social-icons .whatsapp:hover {
+    color: var(--jade);
+    text-shadow: var(--jade-glow);
+}
+
+/* -------------------- CARDS DA HOME -------------------- */
+.card {
+    background: var(--card-dark);
+    border: 1px solid var(--border-soft);
+    padding: 20px;
+    margin: 25px auto;
+    border-radius: var(--radius);
+    width: 92%;
+    transition: var(--transition);
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card h2 {
+    font-size: 1.4rem;
+    margin-bottom: 5px;
+    color: var(--jade);
+}
+
+/* -------------------- FOOTER -------------------- */
+footer {
+    text-align: center;
+    padding: 15px;
+    color: var(--text-muted);
+    margin-top: 50px;
+    font-size: 0.9rem;
+}
+
+/* -------------------- RESPONSIVIDADE -------------------- */
+@media (max-width: 768px) {
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+}
+
+/* -------------------- PÁGINAS INTERNAS -------------------- */
+.page-container {
+    max-width: 1100px;
+    margin: 30px auto 40px;
+    padding: 0 16px;
+}
+
+.page-card {
+    background: #111;
+    border-radius: 12px;
+    padding: 18px 20px;
+    border: 1px solid rgba(255,255,255,0.08);
+    margin-bottom: 18px;
+}
+
+/* ===========================================================
+   ESCOLHER PERSONAGEM
+=========================================================== */
+
+.work-accordion {
+    background: #101010;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+.work-accordion summary {
+    cursor: pointer;
+    padding: 12px 16px;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+}
+
+.char-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 8px;
+    padding: 15px 10px;
+}
+
+.char-option {
+    padding: 8px 10px;
+    border-radius: 999px;
+    border: 1px solid #2e8b57;
+    background: #141414;
+    transition: 0.2s;
+}
+
+.char-option:hover {
+    background: #1b1b1b;
+}
+
+/* ===========================================================
+   FORMULÁRIOS (cadastro + ficha)
+=========================================================== */
+
+.form-page {
+    max-width: 900px;
+    margin: 35px auto;
+}
+
+.form-card {
+    background: #111;
+    padding: 26px;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+.form-group {
+    margin-top: 12px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group input,
+.form-group textarea {
+    background: #151515;
+    border-radius: 8px;
+    border: 1px solid #333;
+    padding: 8px 10px;
+    color: white;
+}
+
+/* ===========================================================
+   PERSONAGENS — LISTAGEM FINAL
+=========================================================== */
+
+.characters-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 14px;
+    margin-top: 14px;
+}
+
+.character-card {
+    background: #111;
+    border-radius: 14px;
+    padding: 16px;
+    text-align: center;
+}
+
+.character-photo {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 12px;
+}
+
+/* ===========================================================
+   🔥 FUNDADORAS + EQUIPE — NOVO DESIGN
+=========================================================== */
+
+.team-section {
+    background: #111;
+    border: 1px solid rgba(255,255,255,0.09);
+    border-radius: 14px;
+    padding: 30px 26px;
+    margin-bottom: 35px;
+}
+
+.team-section h2 {
+    font-size: 1.55rem;
+    color: var(--jade);
+    margin-bottom: 22px;
+    text-align: center;
+}
+
+.team-photo {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 25px;
+    border-radius: 14px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.5);
+}
+
+.team-section p {
+    font-size: 1rem;
+    line-height: 1.55;
+    margin-bottom: 18px;
+    color: #e1e1e1;
+    text-align: justify;
+}
+
+.team-signature {
+    text-align: center;
+    margin-top: 12px;
+    font-style: italic;
+    color: #b5b5b5;
+}
+
+/* ============================
+   RESTAURAÇÃO DO LAYOUT ANTIGO
+   (TikTok • Explorar a House • WhatsApp)
+============================= */
+
+/* CARD PADRÃO DA HOME (versão antiga) */
+.home-card,
+.card-home-old {
+    background: #111;
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 16px;
+    padding: 25px 20px;
+    margin: 25px auto;
+    max-width: 800px;
+    text-align: center;
+    box-shadow: 0 0 10px #00000050;
+}
+
+/* Títulos */
+.card-home-old h2,
+.home-card h2 {
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+/* Ícone + Título */
+.card-home-old h2 i,
+.home-card h2 i {
+    margin-right: 6px;
+}
+
+/* Botões */
+.card-home-old .btn,
+.home-card .btn {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+/* CARD TIKTOK / WHATSAPP */
+.card-social {
+    border-left: 3px solid var(--jade);
+}
+
+/* Texto dentro dos cards */
+.card-home-old p,
+.home-card p {
+    font-size: 0.95rem;
+    color: #dcdcdc;
+    line-height: 1.45;
+}
+
+/* ============================
+   EXPLORAR A HOUSE — VERSÃO ANTIGA
+============================= */
+
+.explore-card {
+    background: #0f0f0f;
+    border-radius: 18px;
+    padding: 22px 20px;
+    border: 1px solid #2e8b57;
+    box-shadow: 0 0 10px #2e8b5750;
+    max-width: 800px;
+    margin: 25px auto;
+}
+
+.explore-card h2 {
+    color: #71ffb4;
+    font-size: 1.4rem;
+    margin-bottom: 18px;
+}
+
+/* Botões internos — formato antigo */
+.explore-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 10px;
+}
+
+.explore-btn {
+    background: #151515;
+    border: 1px solid #2e8b57;
+    border-radius: 8px;
+    padding: 8px;
+    color: #8fe3b2;
+    font-weight: 600;
+    text-align: center;
+    transition: 0.2s;
+}
+
+.explore-btn:hover {
+    background: #1b1b1b;
+    box-shadow: 0 0 8px #2e8b5750;
+}
+
+/* ============================
+   CORREÇÃO — BOTÕES DE PERSONAGENS
+   (versão legível e clara)
+============================= */
+
+.char-option {
+    background: #1a1a1a !important;    /* fundo MAIS claro */
+    border: 2px solid #27c46b !important; /* borda verde forte */
+    color: #c8ffd9 !important;          /* texto verde claro */
+    font-weight: 600;
+    padding: 10px 12px;
+    border-radius: 12px;
+    transition: 0.2s;
+}
+
+.char-option:hover {
+    background: #222 !important;        /* hover suave */
+    box-shadow: 0 0 10px rgba(39,196,107,0.5);
+}
+
+.char-option.char-taken {
+    background: #262626 !important;
+    border-color: #555 !important;
+    color: #999 !important;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* ==============================
+   RESTAURAÇÃO DOS CARDS DA HOME
+   (TikTok, Explorar a House, WhatsApp)
+================================*/
+
+.page-card {
+    background: rgba(255, 255, 255, 0.05) !important;
+    border: 1px solid rgba(0, 255, 136, 0.25) !important;
+    padding: 25px 25px !important;
+    border-radius: 14px !important;
+    box-shadow: 0 0 10px rgba(0,255,136,0.08) !important;
+    text-align: center !important;
+    max-width: 850px;
+    margin: 25px auto !important;
+}
+
+/* Títulos dentro dos cards */
+.page-card h2,
+.page-card h1 {
+    color: #ffffff;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+/* Descrição */
+.page-card p {
+    color: #dcdcdc;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+/* Botão principal */
+.btn-primary {
+    background: #2ecc71 !important;
+    color: #000 !important;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 8px;
+    display: inline-block;
+    margin-top: 10px;
+    transition: 0.2s;
+}
+
+.btn-primary:hover {
+    background: #44e68c !important;
+    box-shadow: 0 0 10px rgba(0,255,136,0.3);
+}
+
+/* Accordion (Explorar a House) restaurado */
+.work-accordion {
+    border: 1px solid rgba(0, 255, 136, 0.3) !important;
+    background: rgba(0,0,0,0.25) !important;
+    padding: 15px !important;
+    border-radius: 14px !important;
+}
+
+.work-accordion summary {
+    color: #76ffb6 !important;
+    font-size: 1.3rem !important;
+    font-weight: 600 !important;
+    text-align: center !important;
+}
+
+.nav-menu-grid .menu-btn {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(0,255,136,0.4);
+    color: #b3ffbf;
+    padding: 12px 12px;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.nav-menu-grid .menu-btn:hover {
+    background: rgba(255,255,255,0.12);
+    box-shadow: 0 0 8px rgba(0,255,136,0.3);
+}
+
+/* ==========================
+   AJUSTE — CARD TIKTOK (VERMELHO)
+========================== */
+
+.page-card.tiktok-card {
+    border: 1px solid rgba(255, 50, 50, 0.35) !important;
+    box-shadow: 0 0 10px rgba(255, 50, 50, 0.15) !important;
+}
+
+.page-card.tiktok-card h2,
+.page-card.tiktok-card p {
+    color: #ffffff !important;
+    text-align: center;
+}
+
+.tiktok-btn {
+    background: #ff3b3b !important;
+    color: white !important;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    display: inline-block;
+    margin-top: 12px;
+    transition: 0.2s;
+}
+
+.tiktok-btn:hover {
+    background: #ff5050 !important;
+    box-shadow: 0 0 10px rgba(255, 80, 80, 0.4);
+}
+
+/* ==========================
+   AJUSTE — EXPLORAR A HOUSE
+========================== */
+
+.work-accordion {
+    border: 1px solid rgba(0, 255, 136, 0.25) !important;
+    background: rgba(255, 255, 255, 0.04) !important;
+    padding: 18px !important;
+    border-radius: 14px !important;
+}
+
+.work-accordion summary {
+    font-size: 1.25rem !important;
+    text-align: center;
+    font-weight: 700;
+    color: #7affbf !important;
+    padding-bottom: 10px;
+}
+
+/* Grade organizada e alinhada */
+.nav-menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 14px;
+    width: 100%;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Botões da grade */
+.nav-menu-grid .menu-btn {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(0,255,136,0.4);
+    color: #b3ffbf;
+    padding: 10px 10px;
+    border-radius: 8px;
+    font-weight: 500;
+    text-align: center;
+    transition: 0.2s;
+}
+
+.nav-menu-grid .menu-btn:hover {
+    background: rgba(255,255,255,0.12);
+    box-shadow: 0 0 8px rgba(0,255,136,0.25);
+}
+
+/* Responsivo elegante */
+@media (max-width: 600px) {
+    .nav-menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 420px) {
+    .nav-menu-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crimson Lotus • Home</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <i class="fa-solid fa-seedling"></i> Crimson Lotus
+    </div>
+
+    <!-- BOTÃO MENU MOBILE -->
+    <div class="menu-toggle" id="menu-toggle">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+
+    <!-- NAV NORMAL + MOBILE -->
+    <nav class="nav-links" id="nav-links">
+        <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+        <a href="fundadoras.html"><i class="fa-solid fa-crown"></i> Fundadoras</a>
+        <a href="equipe.html"><i class="fa-solid fa-users"></i> Equipe</a>
+        <a href="regras.html"><i class="fa-solid fa-scroll"></i> Regras</a>
+        <a href="personagens.html"><i class="fa-solid fa-masks-theater"></i> Personagens</a>
+    </nav>
+</header>
+
+<script>
+// Menu mobile
+const toggle = document.getElementById("menu-toggle");
+const nav = document.getElementById("nav-links");
+
+toggle.addEventListener("click", () => {
+    nav.classList.toggle("open");
+});
+</script>
+
+<main class="page-container">
+
+    <!-- BANNER -->
+    <section class="page-card" style="text-align:center; padding:30px;">
+        <h1 style="font-size:2rem; margin-bottom:10px;">
+            🌺 Crimson Lotus House
+        </h1>
+        <p style="font-size:1rem; color:#ccc;">
+            House inspirada no universo MXTX (MDZS • TGCF • SVSSS).
+        </p>
+    </section>
+
+    <!-- TIKTOK (vermelho) -->
+    <section class="page-card" style="text-align:center;">
+        <h2 style="color:#ff2e2e;">
+            <i class="fa-brands fa-tiktok"></i> TikTok
+        </h2>
+        <p>Acompanhe edits, momentos da house e novidades.</p>
+        <a href="https://www.tiktok.com/@crisomlotus.house?_r=1&_t=ZS-921OhldbKNB"
+           target="_blank"
+           class="btn-primary"
+           style="background:#b30000; margin-top:10px;">
+            Acessar TikTok
+        </a>
+    </section>
+
+    <!-- EXPLORAR A HOUSE (modelo antigo organizado) -->
+    <section class="page-card">
+        <h2 style="text-align:center; margin-bottom:15px;">
+            <i class="fa-solid fa-compass"></i> Explorar a House
+        </h2>
+
+        <div class="nav-menu-grid" style="max-width:480px; margin:auto;">
+
+            <a href="house.html" class="menu-btn">Sobre</a>
+            <a href="fundadoras.html" class="menu-btn">Fundadoras</a>
+            <a href="equipe.html" class="menu-btn">Equipe</a>
+            <a href="regras.html" class="menu-btn">Regras</a>
+
+            <a href="escolher.html" class="menu-btn">Escolher personagem</a>
+            <a href="cadastro.html" class="menu-btn">Cadastro</a>
+            <a href="ficha.html" class="menu-btn">Ficha</a>
+            <a href="personagens.html" class="menu-btn">Personagens</a>
+
+        </div>
+    </section>
+
+    <!-- WHATSAPP (verde) -->
+    <section class="page-card" style="text-align:center;">
+        <h2 style="color:#2ecc71;">
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp
+        </h2>
+        <p>Entre no grupo após criar sua ficha e escolher seu personagem.</p>
+        <a href="https://chat.whatsapp.com/IImWyCfE3lfLqzPrKfKk8q"
+           target="_blank"
+           class="btn-primary"
+           style="background:#27ae60; margin-top:10px;">
+            Acessar Grupo
+        </a>
+    </section>
+
+    <!-- BOAS-VINDAS -->
+    <section class="page-card">
+        <h2><i class="fa-solid fa-heart"></i> Bem-vindos ao Universo Crimson Lotus</h2>
+        <p>
+            A Crimson Lotus nasceu para unir fãs das obras MXTX em um espaço agradável, seguro e organizado.
+            Aqui você poderá interpretar, criar histórias, viver seus personagens e mergulhar em um multiverso
+            completo entre cultivadores, deuses, fantasmas e guerreiros.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>© Crimson Lotus • Projeto feito para fins de roleplay</p>
+</footer>
+
+</body>
+</html>
